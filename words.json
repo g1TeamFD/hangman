@@ -525,5 +525,287 @@
         "clue": "A small group of the best choices picked from a larger group."
       }
     ]
+  },
+  "chapter43": {
+    "label": "Chapter 43: Decoupling",
+    "sub": "Words about separating connected things to understand them independently.",
+    "icon": "🔗",
+    "words": [
+      {
+        "word": "SEPARATION",
+        "clue": "The act of dividing things apart."
+      },
+      {
+        "word": "INDEPENDENCE",
+        "clue": "The ability to function without depending on something else."
+      },
+      {
+        "word": "DISTINCTION",
+        "clue": "A difference between two things."
+      },
+      {
+        "word": "ISOLATION",
+        "clue": "Separating something from other things."
+      },
+      {
+        "word": "INTERDEPENDENCE",
+        "clue": "A situation where two or more things depend on each other."
+      },
+      {
+        "word": "DEPENDENCY",
+        "clue": "A situation where something relies on another thing."
+      },
+      {
+        "word": "ANALYSIS",
+        "clue": "Examining something carefully to understand it."
+      },
+      {
+        "word": "INDEPENDENT THINKING",
+        "clue": "The ability to form your own ideas and opinions."
+      },
+      {
+        "word": "DIVISION",
+        "clue": "The process of splitting something into smaller parts."
+      },
+      {
+        "word": "AUTONOMY",
+        "clue": "The freedom to make your own decisions."
+      }
+    ]
+  },
+  "chapter44": {
+    "label": "Chapter 44: Idea Validation",
+    "sub": "Words about checking whether an idea is useful, realistic and workable.",
+    "icon": "💡",
+    "words": [
+      {
+        "word": "FEASIBILITY",
+        "clue": "The possibility of successfully carrying out an idea."
+      },
+      {
+        "word": "EVALUATION",
+        "clue": "Judging the quality or value of something."
+      },
+      {
+        "word": "EVIDENCE",
+        "clue": "Information that supports a statement or idea."
+      },
+      {
+        "word": "POTENTIAL",
+        "clue": "The possibility of developing or achieving something."
+      },
+      {
+        "word": "PROTOTYPE",
+        "clue": "An early model of a product used for testing."
+      },
+      {
+        "word": "RESEARCH",
+        "clue": "The process of gathering information about something."
+      },
+      {
+        "word": "RELIABILITY",
+        "clue": "The ability to be trusted or depended on."
+      },
+      {
+        "word": "PRACTICALITY",
+        "clue": "The quality of being useful and realistic."
+      },
+      {
+        "word": "VERIFICATION",
+        "clue": "The process of checking whether something is correct."
+      },
+      {
+        "word": "VALIDATION",
+        "clue": "The process of confirming that an idea is worthwhile."
+      }
+    ]
+  },
+  "chapter45": {
+    "label": "Chapter 45: Execution",
+    "sub": "Words about turning ideas and plans into action.",
+    "icon": "🚀",
+    "words": [
+      {
+        "word": "IMPLEMENTATION",
+        "clue": "The process of putting a plan into action."
+      },
+      {
+        "word": "COORDINATION",
+        "clue": "Organising people or activities to work together."
+      },
+      {
+        "word": "EFFICIENCY",
+        "clue": "Completing work with minimum wasted time and resources."
+      },
+      {
+        "word": "COMMITMENT",
+        "clue": "The willingness to stay dedicated to a task."
+      },
+      {
+        "word": "INITIATIVE",
+        "clue": "The ability to take action without being told."
+      },
+      {
+        "word": "PRIORITISATION",
+        "clue": "Deciding which tasks are most important."
+      },
+      {
+        "word": "ACCOUNTABILITY",
+        "clue": "Taking responsibility for your actions and decisions."
+      },
+      {
+        "word": "ADAPTABILITY",
+        "clue": "The ability to adjust to new situations."
+      },
+      {
+        "word": "RESOURCES",
+        "clue": "Materials, people or tools needed to complete a task."
+      },
+      {
+        "word": "DETERMINATION",
+        "clue": "The willingness to continue despite difficulties."
+      }
+    ]
+  },
+  "chapter46": {
+    "label": "Chapter 46: Feedback Treatment",
+    "sub": "Words about receiving, understanding and using feedback to improve.",
+    "icon": "📝",
+    "words": [
+      {
+        "word": "CONSTRUCTIVE",
+        "clue": "Helpful and intended to improve something."
+      },
+      {
+        "word": "CRITICISM",
+        "clue": "An opinion that identifies faults or weaknesses."
+      },
+      {
+        "word": "REFLECTION",
+        "clue": "Carefully thinking about past actions or experiences."
+      },
+      {
+        "word": "IMPROVEMENT",
+        "clue": "The process of making something better."
+      },
+      {
+        "word": "PERSPECTIVE",
+        "clue": "A particular way of looking at something."
+      },
+      {
+        "word": "RECEPTIVENESS",
+        "clue": "The willingness to listen to and consider new ideas."
+      },
+      {
+        "word": "ACKNOWLEDGEMENT",
+        "clue": "Recognising or accepting something."
+      },
+      {
+        "word": "MODIFICATION",
+        "clue": "Making changes to improve something."
+      },
+      {
+        "word": "ASSESSMENT",
+        "clue": "The process of examining or judging performance."
+      },
+      {
+        "word": "OPENNESS",
+        "clue": "Being willing to consider different opinions and suggestions."
+      }
+    ]
+  },
+  "chapter47": {
+    "label": "Chapter 47: Idea Validation",
+    "sub": "Words about testing and examining ideas to see whether they are practical and effective.",
+    "icon": "🔍",
+    "words": [
+      {
+        "word": "VIABILITY",
+        "clue": "The ability of an idea to work successfully."
+      },
+      {
+        "word": "SUITABILITY",
+        "clue": "How appropriate something is for a particular purpose."
+      },
+      {
+        "word": "FEASIBILITY",
+        "clue": "The possibility of successfully carrying out an idea."
+      },
+      {
+        "word": "ASSESSMENT",
+        "clue": "The process of judging the quality of something."
+      },
+      {
+        "word": "EXPERIMENTATION",
+        "clue": "Testing different methods to discover what works."
+      },
+      {
+        "word": "ACCURACY",
+        "clue": "The quality of being correct and precise."
+      },
+      {
+        "word": "ASSUMPTION",
+        "clue": "Something believed to be true without sufficient proof."
+      },
+      {
+        "word": "CONFIRMATION",
+        "clue": "The process of establishing that something is correct."
+      },
+      {
+        "word": "EFFECTIVENESS",
+        "clue": "The ability to produce the intended result."
+      },
+      {
+        "word": "REFINEMENT",
+        "clue": "The process of making small improvements."
+      }
+    ]
+  },
+  "chapter48": {
+    "label": "Chapter 48: Objection Handling",
+    "sub": "Words about understanding concerns and responding to disagreements.",
+    "icon": "🗣️",
+    "words": [
+      {
+        "word": "OBJECTION",
+        "clue": "A statement expressing disagreement or concern."
+      },
+      {
+        "word": "REBUTTAL",
+        "clue": "A response that challenges an opposing argument."
+      },
+      {
+        "word": "CLARIFICATION",
+        "clue": "Making something easier to understand by providing more information."
+      },
+      {
+        "word": "PERSUASION",
+        "clue": "The ability to influence someone through communication or reasoning."
+      },
+      {
+        "word": "NEGOTIATION",
+        "clue": "A discussion between people to reach an agreement."
+      },
+      {
+        "word": "CONCERN",
+        "clue": "A feeling of worry or doubt about something."
+      },
+      {
+        "word": "JUSTIFICATION",
+        "clue": "A reason or explanation showing why something is acceptable."
+      },
+      {
+        "word": "COUNTERARGUMENT",
+        "clue": "An argument that presents an opposing viewpoint."
+      },
+      {
+        "word": "EMPATHY",
+        "clue": "The ability to understand another person's feelings or opinions."
+      },
+      {
+        "word": "RESOLUTION",
+        "clue": "The process of finding an answer to a disagreement or problem."
+      }
+    ]
   }
 }
